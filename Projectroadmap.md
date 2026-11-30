@@ -16,7 +16,7 @@ I spent time researching different python projects that could help me build OPTO
 - [x] Create the main OPTO python file
 - [x] Create a folder with sample images to be used for testing
 - [x] Write code to scan a folder of photos
-- [ ] Display photo names and the files size
+- [x] Display photo names and the files size
 - [ ] Research and test hashlib for being able to identify duplicated images
 - [ ] Develop a basica duplicate photo detection
 - [ ] Test the code and document the trial and errors
