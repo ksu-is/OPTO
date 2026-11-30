@@ -13,9 +13,9 @@ OPTO is a Python photo storage optimizer designed to help organize its users pho
 ## Sprint 1 Research and test results:
 I spent time researching different python projects that could help me build OPTO and came across PyDuplicateFinder by sw4tk on Github (https://github.com/sw4tk/PyDuplicateFinder). I chose to test this and downloaded it and tested it in VS code. This program uses hashlib library which creates hashes of files and identifies which images are exact duplicates of each other. In VS code i created folders containing exact images in each. i ran the program using python3 main.py . The program called out the duplicated images (including one with different name) and ignored the non-duplicated images. This program helped me understand how i could use hashlib in my own program for OPTO.One flaw i noticed in this program is that the image has to be the exact duplicate file rather than photos that look similar. i inserted two of the same images that were simply just saved differently, and this program was not able to detect that it was the same image. 
 ## Sprint 2 - Beginning Development
-- [ ] Create the main OPTO python file
-- [ ] Create a folder with sample images to be used for testing
-- [ ] Write code to scan a folder of photos
+- [x] Create the main OPTO python file
+- [x] Create a folder with sample images to be used for testing
+- [x] Write code to scan a folder of photos
 - [ ] Display photo names and the files size
 - [ ] Research and test hashlib for being able to identify duplicated images
 - [ ] Develop a basica duplicate photo detection
