@@ -28,3 +28,16 @@ for photo_hash, files in hashes.items():
         print("Duplicate group:")
         for file in files:
             print(file)
+duplicate_count = 0
+saved_space = 0
+for files in hashes.values():
+    if len(files) > 1:
+        extra_copies = len(files) - 1
+        duplicate_count += extra_copies
+        path = os.path.join("test_images", files[0])
+        size = os.path.getsize(path)
+        saved_space += size * extra_copies
+print("\nStorage Summary:")
+print(f"Total photos scanned: {len(photos)}")
+print(f"Extra duplicate copies: {duplicate_count}")
+print(f"Potential storage savings: {saved_space / (1024 * 1024):.2f} MB")
