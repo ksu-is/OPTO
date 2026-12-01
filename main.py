@@ -10,10 +10,14 @@ def scan_photos(folder):
 def hash_photo(path):
     with open(path, "rb") as photo:
         return hashlib.sha256(photo.read()).hexdigest()
-photos = scan_photos("test_images")
+folder = input("Enter your photo folder: ")
+if not os.path.isdir(folder):
+    print("Folder not found.")
+    exit()
+photos = scan_photos(folder)
 hashes = {}
 for file in photos:
-    path = os.path.join("test_images", file)
+    path = os.path.join(folder, file)
     size = os.path.getsize(path)
     size_mb = size / (1024 * 1024)
     print(f"{file}: {size_mb:.2f} MB")
@@ -34,7 +38,7 @@ for files in hashes.values():
     if len(files) > 1:
         extra_copies = len(files) - 1
         duplicate_count += extra_copies
-        path = os.path.join("test_images", files[0])
+        path = os.path.join(folder, files[0])
         size = os.path.getsize(path)
         saved_space += size * extra_copies
 print("\nStorage Summary:")

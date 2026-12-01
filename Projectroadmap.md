@@ -21,7 +21,8 @@ I spent time researching different python projects that could help me build OPTO
 - [x] Develop a basica duplicate photo detection
 - [x] Test the code and document the trial and errors
 - [x] Calculate potential storage savings off of duplicated images
-
+- [x] Allow users to enter their own photo folder
+For Sprint 2 I was able to create succesful code and work through spelling, indentation, and general code errors. I struggles maainly when trying to group the duplicated images. Once i fixed the issues, i scaned the five images and was able to identify te duplicated images. I used 5 sample images and included hashlib for this test. Two of the images were duplicates. I was able to add a feature that can help calculate how much storage you could save when deleting duplicated images. For my samble images it calculated that it could save 5.60MB of storage. I also tested both valid and invalid folders to make sure the program could be able to reconize if a folder exists or not when people add a folder.
 ## Sprint 3 - Creating presentation
 - [ ] Create a powerpoint explaining OPTO
 - [ ] Explain what problem it solves
