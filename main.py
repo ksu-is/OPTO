@@ -16,9 +16,11 @@ if not os.path.isdir(folder):
     exit()
 photos = scan_photos(folder)
 hashes = {}
+total_storage = 0
 for file in photos:
     path = os.path.join(folder, file)
     size = os.path.getsize(path)
+    total_storage += size
     size_mb = size / (1024 * 1024)
     print(f"{file}: {size_mb:.2f} MB")
     photo_hash = hash_photo(path)
@@ -54,3 +56,4 @@ print("\nStorage Summary:")
 print(f"Total photos scanned: {len(photos)}")
 print(f"Extra duplicate copies: {duplicate_count}")
 print(f"Potential storage savings: {saved_space / (1024 * 1024):.2f} MB")
+print(f"Total photo storage: {total_storage / (1024 * 1024):.2f} MB")

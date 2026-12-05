@@ -26,7 +26,7 @@ For Sprint 2 I was able to create succesful code and work through spelling, inde
 ## Sprint 3 - Creating presentation
 - [x] Display Duplicated photo recommendations
 - [x] Allow poeple to choose which duplicate images they want to keep
-- [ ] Calculate users total photo storage
+- [x] Calculate users total photo storage
 - [ ] Improve results display
 - [ ] Test and fix the new features
 - [ ] Create the powerpoint slide
