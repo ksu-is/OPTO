@@ -29,14 +29,15 @@ For Sprint 2 I was able to create succesful code and work through spelling, inde
 - [x] Calculate users total photo storage
 - [x] Improve results display
 - [x] Test and fix the new features
-- [ ] Create the powerpoint slide
-- [ ] Explain what problem OPTO solves
-- [ ] Explain OPTO's value and benefits
+- [x] Create the powerpoint slide
+- [x] Explain what problem OPTO solves
+- [x] Explain OPTO's value and benefits
 - [ ] Make summary of OPTO's development process
 - [ ] Upload powerpoint 
 For sprint 3 i improved OPTO by adding a feature that will recommed which duplicated image to delete and will allow users to choose which images they want to keep. I was also able to add a feature for calculation which calculates the total photo storage and how much storage would be left over if a duplicated image was deleted. I also improved how the results are displayed so they could be easier to understand. I ran tests to test both invalid and valid selections. For this i also created a folder containing four different images. OPTO successfully detected no duplicated images in this folder. I did have an issue where OPTO's storage summary was not displaying, but i was able to fix it so it would show. OPTO is able to make recommendations but does not delete any images. 
+I began added a basic GUI for OPTO. i used Tinker and used the calculator GUI project we worked on in class to build it. I scanned the five test images successfully in a seperate window. I would like to continue building the GUI in the future to be able to make it easier to use and be able to integrate all of the features OPTO offers so far. I created a powerpoint slide which introduces and explains OPTO. It is an attractive slide meant to give you quick information on OPTO's purpose, benefit, and solution. It also shows its testing results and the developing GUI. 
 ## Future improvements
-- [ ] Add GUI 
+- [ ] Complete and test GUI 
 - [ ] Explore a basic photo viewer for tracking user interactions
 - [ ] Test, fix and document the program
 
