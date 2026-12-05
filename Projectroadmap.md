@@ -27,7 +27,7 @@ For Sprint 2 I was able to create succesful code and work through spelling, inde
 - [x] Display Duplicated photo recommendations
 - [x] Allow poeple to choose which duplicate images they want to keep
 - [x] Calculate users total photo storage
-- [ ] Improve results display
+- [x] Improve results display
 - [ ] Test and fix the new features
 - [ ] Create the powerpoint slide
 - [ ] Explain what problem OPTO solves

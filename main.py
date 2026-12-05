@@ -52,8 +52,16 @@ for files in hashes.values():
         path = os.path.join(folder, files[0])
         size = os.path.getsize(path)
         saved_space += size * extra_copies
-print("\nStorage Summary:")
+print("\n==============================")
+print("     OPTO STORAGE SUMMARY")
+print("==============================")
 print(f"Total photos scanned: {len(photos)}")
 print(f"Extra duplicate copies: {duplicate_count}")
-print(f"Potential storage savings: {saved_space / (1024 * 1024):.2f} MB")
-print(f"Total photo storage: {total_storage / (1024 * 1024):.2f} MB")
+print(f"Current storage: {total_storage / (1024 * 1024):.2f} MB")
+print(f"Potential savings: {saved_space / (1024 * 1024):.2f} MB")
+
+remaining_storage = total_storage - saved_space
+
+print(f"Storage after cleanup: {remaining_storage / (1024 * 1024):.2f} MB")
+print("==============================")
+print("No photos have been deleted.")
