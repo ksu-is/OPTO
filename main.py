@@ -26,12 +26,13 @@ for file in photos:
         hashes[photo_hash].append(file)
     else:
         hashes[photo_hash] = [file]
-print("\nDuplicate Photos:")
+print("\nDuplicate Photo Recommendations:")
 for photo_hash, files in hashes.items():
     if len(files) > 1:
-        print("Duplicate group:")
-        for file in files:
-            print(file)
+        print("\nDuplicate group:")
+        print("Recommended to keep:", files[0])
+        for file in files[1:]:
+            print("Recommended to delete:", file)
 duplicate_count = 0
 saved_space = 0
 for files in hashes.values():
