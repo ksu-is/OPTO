@@ -28,13 +28,15 @@ For Sprint 2 I was able to create succesful code and work through spelling, inde
 - [x] Allow poeple to choose which duplicate images they want to keep
 - [x] Calculate users total photo storage
 - [x] Improve results display
-- [ ] Test and fix the new features
+- [x] Test and fix the new features
 - [ ] Create the powerpoint slide
 - [ ] Explain what problem OPTO solves
 - [ ] Explain OPTO's value and benefits
 - [ ] Make summary of OPTO's development process
 - [ ] Upload powerpoint 
+For sprint 3 i improved OPTO by adding a feature that will recommed which duplicated image to delete and will allow users to choose which images they want to keep. I was also able to add a feature for calculation which calculates the total photo storage and how much storage would be left over if a duplicated image was deleted. I also improved how the results are displayed so they could be easier to understand. I ran tests to test both invalid and valid selections. For this i also created a folder containing four different images. OPTO successfully detected no duplicated images in this folder. I did have an issue where OPTO's storage summary was not displaying, but i was able to fix it so it would show. OPTO is able to make recommendations but does not delete any images. 
 ## Future improvements
+- [ ] Add GUI 
 - [ ] Explore a basic photo viewer for tracking user interactions
 - [ ] Test, fix and document the program
 
