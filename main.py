@@ -59,9 +59,6 @@ print(f"Total photos scanned: {len(photos)}")
 print(f"Extra duplicate copies: {duplicate_count}")
 print(f"Current storage: {total_storage / (1024 * 1024):.2f} MB")
 print(f"Potential savings: {saved_space / (1024 * 1024):.2f} MB")
-
-remaining_storage = total_storage - saved_space
-
-print(f"Storage after cleanup: {remaining_storage / (1024 * 1024):.2f} MB")
+print(f"Storage after cleanup: {(total_storage - saved_space) / (1024 * 1024):.2f} MB")
 print("==============================")
 print("No photos have been deleted.")
