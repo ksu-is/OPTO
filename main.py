@@ -27,12 +27,20 @@ for file in photos:
     else:
         hashes[photo_hash] = [file]
 print("\nDuplicate Photo Recommendations:")
-for photo_hash, files in hashes.items():
+for phot_hash, files in hashes.items():
     if len(files) > 1:
         print("\nDuplicate group:")
-        print("Recommended to keep:", files[0])
-        for file in files[1:]:
-            print("Recommended to delete:", file)
+        for i in range(len(files)):
+            print(i + 1, files[i])
+        choice = input("Enter the number of the photo you want to keep: ")
+        if choice.isdigit() and 1 <= int(choice) <= len(files):
+            keep = files[int(choice) - 1]
+            print("Selected to keep:", keep)
+            for file in files:
+                if file != keep:
+                        print("Recommended to delete:", file)
+        else:
+          print("Invalid selection.")
 duplicate_count = 0
 saved_space = 0
 for files in hashes.values():
